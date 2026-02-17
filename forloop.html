@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- print 1 to 20 -->
+    <!-- <script>
+        for (let i = 0 ; i < 20 ; i++){
+            document.write(i+"<br>")
+        }
+    </script> -->
+    <!-- print even -->
+    <!-- <script>
+        for (let i = 0 ; i < 20 ; i++) {
+        if (i%2==0)
+        {
+            document.write (`${i} ===> even <br>`)
+
+        }
+        else{
+            document.write(`${i}===>odd <br>`)
+        }
+    }
+    </script>  -->
+    <!-- print 5 table -->
+    <!-- <script>
+        let a = 5
+        for ( let i = 1; i<=10; i++){
+            document.write( `${a} x ${i} = ${a*i} `+ "<br>")
+        }
+    </script> -->
+    <!-- print 10 table -->
+    <!-- <script>
+        let a = 10 
+        for (let i = 1 ; i <=10 ; i++ ){
+            document.write(`${a} x ${i} = ${a*i}`+ "<br>")
+        }
+     </script> -->
+    <!--  print the name  -->
+    <!--  <script>
+        let name = ['Rishabh' , 'rahul', 'vinod' , 'kunal']
+        for ( let i = 0 ; i<= name.length; i++){
+              document.write(name[i]+ "<br>")
+        }
+      </script> -->
+    <!--  4. Sum all numbers from 1 to 100. -->
+    <!--  <script>
+        let sum = 0
+        for (let i = 1 ; i <= 100; i++){
+            sum = sum + i 
+            }
+         document.write(sum)
+       </script> -->
+    <!--  5. Print each character of a string -->
+    <!-- <script>
+            for (let ch of "String"){
+                document.write(ch)
+            }
+
+        </script> -->
+    <!--  <script>
+            for (let ch of "String"){
+                document.write(ch + "<br>")
+            }
+        </script> -->
+    <!--    6. Reverse a string using a for loop. -->
+    <!--  <script>
+            let Reversed = ""
+            let str = "hello"
+         /*    for (let i =str.length - 1; i>=0; i--){
+                Reversed += str[i]
+
+            }
+            document.write(Reversed) */
+            document.write(str.length - 1)
+         </script>  -->
+    <!-- 7. Find the largest number in an array -->
+    <!-- <script>
+        let arr = [2, 4, 5, 1, 9]
+        let max = arr[0]
+
+        for (let i = 1; i <= arr.length; i++) {
+             if (arr[i]> max){ 
+               max = arr[i]
+             }
+                
+            }
+            document.write(max)
+    </script> -->
+    <!--  8. Count vowels in a string -->
+    <!-- <script>
+        let Str = "Stringhello"
+        let count = 0
+        for (let i=1; i<Str.length; i++){
+            let ch=Str[i].toLowerCase()
+            if (ch === 'a' || ch === 'e' || ch === 'i' || ch === 'o' || ch === 'u') {
+        count++ ;
+    }
+}
+
+
+        document.write(count)
+       </script>
+ -->
+
+    <!--     9. Print star pattern using for loop. -->
+    <!--  <script>
+                    let num = 5;
+                    for(let i=1; i<=num; i++){
+                        row=""
+                         for(let j=1; j<=i; j++){
+                          row+="*"
+
+                    }
+                    document.write(row+"<br>")
+                    }
+        </script> -->
+    <!--  10. Calculate factorial of a number -->
+    <!-- <script>
+             let num = 4;  
+            let fact = 1;
+
+            for (let i = 1; i <= num; i++) {
+            fact = fact * i;
+            }
+
+            document.write(fact);
+
+        </script> -->
+    <!--   11. Remove duplicate values from an array -->
+    <!-- <script>
+        let arr = [1, 2, 3, 2, 4, 1, 5]
+
+        let uniqueArr = []
+
+        for (let i = 0; i < arr.length; i++) {
+            if (!uniqueArr.includes(arr[i])) {
+                uniqueArr.push(arr[i]);
+            }
+        }
+
+      
+        console.log( uniqueArr);
+
+    </script> -->
+    <!-- <script>
+        let name = ['rishabh' , 'rahul', 'mohit'] 
+            for(let i = 0; i < name.length; i++ ){
+            document.write(name[i] +"<br>")
+        }
+    </script> -->
+   <!--  <script>
+         let num = prompt("enter the value");
+         let fact = 1; 
+         for (i=1; i<=num;i++){
+            fact = fact*i
+         }
+         document.write(fact)
+    </script> -->
+   <!--  15. Check if a string is a palindrome. -->
+     <script>
+        function isPalindromeNumber(num) {
+  let str = num.toString();
+  document.write(str + '<br>')
+  let reverse = str.split("")
+  document.write(reverse + '<br>')
+  let reversed = str.split("").reverse().join("");
+  document.write(reversed)
+  return str === reversed;
+}
+
+console.log(isPalindromeNumber(121)); // true
+/* console.log(isPalindromeNumber(123)); // false */
+
+     </script>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-box {
+  background: white;
+  width: 320px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.score-box h2 {
+  color: #0a2540;
+  margin-bottom: 15px;
+}
+
+.stars {
+  font-size: 28px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.status {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.progress {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.progress-fill {
+  width: 85%;
+  height: 100%;
+  background: green;
+  border-radius: 5px;
+}

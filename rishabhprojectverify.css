@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.verify-box {
+  background: white;
+  width: 320px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.verify-box h2 {
+  color: #0a2540;
+  margin-bottom: 20px;
+}
+
+.verify-box select,
+.verify-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.verify-box a {
+  display: block;
+  background: #144272;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}

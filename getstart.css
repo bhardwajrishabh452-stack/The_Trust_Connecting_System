@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f5f9;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background: #0a3d62;
+  color: #fff;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+}
+
+.header p {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+/* MAIN CONTAINER */
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* CARDS */
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  color: #0a3d62;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.card p, .card li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.card ul {
+  padding-left: 18px;
+}
+
+/* BUTTON */
+.btn-box {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #0a3d62;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #063251;
+}
+
+/* FOOTER */
+.footer {
+  background: #eaeaea;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (min-width: 768px) {
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .btn-box {
+    grid-column: span 3;
+  }
+}

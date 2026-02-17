@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #eef2f7;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload-box {
+  background: white;
+  width: 340px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.upload-box h2 {
+  color: #0a2540;
+  margin-bottom: 20px;
+}
+
+.upload-box input,
+.upload-box textarea {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.upload-box textarea {
+  height: 80px;
+  padding: 10px;
+  resize: none;
+}
+
+.upload-box a {
+  display: block;
+  background: green;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}

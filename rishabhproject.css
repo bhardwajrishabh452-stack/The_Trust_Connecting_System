@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+}
+
+
+.navbar {
+  background: #0a2540;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+
+.hero {
+  background: linear-gradient(to right, #0a2540, #144272);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #00c2ff;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+
+.features {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+
+}
+.features a {
+    text-decoration: none;  
+   
+}
+
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.login {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.login-box {
+  max-width: 320px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: #0a2540;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.trust {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.trust-card {
+  background: white;
+  max-width: 320px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.score {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.safe {
+  color: green;
+}
+
+.progress {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  margin: 15px 0;
+}
+
+.progress-fill {
+  width: 90%;
+  height: 100%;
+  background: green;
+  border-radius: 5px;
+}
+
+footer {
+  background: #0a2540;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+
+@media (max-width: 600px) {
+  .navbar nav {
+    display: none;
+  }
+}

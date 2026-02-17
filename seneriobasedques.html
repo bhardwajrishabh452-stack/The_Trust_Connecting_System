@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /* 1. Create an object student with properties name, age, and marks. Write a function that calculates
+        whether the student passed (marks ≥ 40). */
+        let student = {
+            name: "rahul",
+            age: 22,
+            mark: {
+                marks1: 42,
+                marks2: 43,
+                marks3: 30,
+                marks4: 35,
+                marks5: 20,
+                total: function () {
+
+
+                    return (this.marks1 + this.marks2 + this.marks3 + this.marks4 + this.marks5) / 500 * 100
+                }
+                
+            },
+            checkresult: function(total) {
+                    if (total > 40) {
+                        return "pass"
+                    }
+                    else {
+                        return "fail"
+
+                    }
+
+                }
+
+
+        }
+        document.write(student.mark.total()+'<br>')
+        document.write(student.checkresult(student.mark.total()))
+
+        /*  function checkresult(student){
+             if(student.mark>=40){
+             return "pass"
+         }
+         else{
+             return "fail"
+ 
+         } 
+  */
+
+
+        /*  2. You have an array of employee objects: [{name: 'Amit', salary: 40000}, {name: 'Priya', salary:
+            55000}]. Write a function that increases everyone’s salary by 10% */
+        /* let employee = [{ name: 'Amit', salary: 40000 },
+        { name: 'Priya', salary: 55000 }
+        ]
+        function increasesalary(emparray) {
+            for (let i = 0; i < emparray.length; i++) {
+                emparray[i].salary = emparray[i].salary * 1.10
+            }
+            return emparray
+        }
+        let result = increasesalary(employee);
+
+        for (let i = 0; i < result.length; i++) {
+            document.write(
+                result[i].name + " : " + result[i].salary + "<br>"
+            )
+        } */
+        /* 3. Given an object of item prices: {apple: 100, banana: 60, mango: 150}. Write a function that
+        returns the total cost of all items. */
+        /*    let prices = {
+               apple: 100,
+               banana: 60,
+               mango: 150
+           }
+   
+           function totalCost(items) {
+               let total = 0
+   
+               for (let key in items) {
+                   total = total + items[key]
+               }
+   
+               return total
+           }
+           document.write(totalCost(prices)) */
+
+    </script>
+</body>
+
+</html>

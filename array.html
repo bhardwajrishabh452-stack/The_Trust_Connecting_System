@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /* let num = [10,20,30,40]
+        let sum = 0
+        for (let i=0; i<num.length; i++){
+            sum = sum+num[i]
+        }
+        document.write(sum) */
+
+        /* let array = [10,20,30,40]
+        for (let i=0; i<array.length; i++){
+          document.write(array[i],"<br>")
+        }
+         */
+        /* Find the largest value from the given array */
+        /*  let num = [25, 12, 78, 34, 56]
+         let larger =num[0]
+          for (let i = 1; i < num.length; i++) {
+             if (num[i]> larger){ 
+             larger = num[i]
+             }
+            }
+            document.write(larger) */
+        /* Count even numbers in an array */
+        /* let arr = [2, 5, 8, 11, 14];
+let count = 0;
+
+for (let i = 0; i < arr.length; i++) {
+  if (arr[i] % 2 === 0) {
+      count++;
+  }
+}
+document.write(count); */
+
+        /* reverse in array */
+        /* let arr = [1, 2, 3, 4];
+             reversed = [];
+                
+                for (let i = arr.length - 1; i >= 0; i--) {
+                    reversed.push(arr[i]);
+                }
+                document.write(reversed); */
+        /* sudent: ["mohan","rishabh","ram",[20,30,40]] */
+        /* let student = ["mohan","rishabh","ram",[20,30,40]]
+       /* {
+           document.write(student[3][1])
+       }  */
+        /* print all variables
+        for(let i= 0 ; x<student.length; i++){
+            if(  Array.isArray(student[i])){
+                 for (let j = 0; j < student[i].length; j++) {
+                    document.write(student[i][j],"<br>");
+            }
+            
+        }else {
+            document.write(student[i][j])
+        
+            } }*/
+
+        /* for(let i = 0; i <student[3].length; i++){
+            document.write(student[3][i]+'<br>')
+        }
+         */
+        // Q1 Count Even and Odd Numbers
+           /* let arr = [1,2,3,4,5,6,7,8,9]
+           let even = 0
+           let odd = 0
+           for (let i=0; i<arr.length; i++){
+            if(arr[i]%2===0){
+                even++
+            }else{
+                odd++
+            }
+           }
+           document.write("even=",even)
+           document.write("odd=",odd) */
+
+           //Q2. Count Total Elements
+           /* let arr =[2,4,3,5,7,5,78,45]
+           let count=0
+           for(let i=0; i<arr.length; i++){
+            count++
+           }
+           document.write(count) */
+
+           //Q3. Print Elements at Odd Index
+           /* let arr = [10, 20, 30, 40, 50,45]
+
+          for (let i = 0; i < arr.length; i++) {
+             if (i % 2 !== 0) {
+          document.write(arr[i])
+             }
+        }   */
+
+
+    //Q4. count positivee number
+                /* let arr = [-12, 25, -21, 58, 79, 13]
+                let count = 0
+
+                for (let i = 0; i < arr.length; i++) {
+                 if (arr[i] < 0) {
+                 count++
+                }
+                }
+                document.write(count) */
+
+        /* nested array */
+        /*  Print All Elements of a Nested Array  */
+        /* let arr = [1,2,[3,4],[5,6]]
+       for (let i = 0; i<arr.length; i++){
+           if (Array.isArray(arr[i])){
+               for(j=0; j<arr[i].length; j++){
+                   document.write(arr[i][j])
+               }
+           }
+           else{
+       
+           }
+       }
+       document.write(arr[i]) */
+        /* Find Sum of Nested Array */
+        /* let arr = [1,2,[3,4],[5,6]]
+        let sum = 0
+        for (let i=0; i<arr.length; i++){
+            if(Array.isArray(arr[i])){
+                for(j=0; j<arr[i].length; j++){
+                    sum += arr[i][j]
+                }
+            }
+            else{
+                sum +=arr[i]
+            }
+        }
+        document.write(sum)
+         */
+        /* Count Total Elements (excluding arrays) */
+        /* let arr = [1, [2, 3, 4], [5]]
+       let count= 0
+       for (let i=0; i<arr.length; i++){
+           if (Array.isArray(arr[i])){
+               for(j=0; j<arr[i].length; j++){
+                   count++
+               }
+           }else{
+               count++
+           }
+       
+           }
+           document.write(count)
+        */
+        /*  Find Largest Number in Nested Array */
+        /*  let arr = [10, [25, 5], [40, 15]]
+             let max = arr[0]
+             for(let i =0; i<arr.length; i++){
+                 if(Array.isArray(arr[i])){
+                     for(let j=0; j<arr[i].length; j++){
+                         if (arr[i][j]>max){
+                             max=arr[i][j]
+                         }
+                     }
+                     
+                         
+                     }else{
+                         if (arr[i] > max) {
+                         max = arr[i]
+                     }
+         
+                     }
+                 }
+                 document.write(max) 
+  */
+        /*  Count Even Numbers in Nested Array */
+        /*  let arr = [1, [2, 4], [5, 6, 8]]
+      let count = 0
+      for (let i=0; i<arr.length; i++){
+        if(Array.isArray(arr[i])){
+            for(let j=0; j<arr[i].length; j++){
+                if (arr[i][j] % 2  === 0){
+                count++
+                }
+                
+            }
+
+            }else if (arr[i]%2===0){
+                count++
+            }
+            }
+            document.write(count)
+ */
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

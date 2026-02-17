@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- properties of object -->
+    <!-- <h1>laptop</h1>
+    <p id="demo"></p>
+    <script>
+        const laptop ={model:"hp",processer:"i5",Storage:"556" };
+        document.getElementById("demo").innerHTML="the detail of laptop is" +  `${laptop.model},${laptop.processer},${laptop.Storage}`
+
+    </script> -->
+   <!--  object method with the properties -->
+     <!-- <h1>
+        javascript object
+     </h1>
+     <h2>object method</h2>
+     <p id="demo"></p>
+     <script>
+        const person= {
+            fristname : "Rishabh",
+            lastname: "Bhardwaj",
+            id : "24scse2240114",
+            fullname: function(){
+                return this.fristname +"" + this.lastname;
+            }
+
+        };
+        document.getElementById("demo").innerHTML = person.fullname();
+     </script> -->
+    
+     <!--    /*  Given an object:
+      let car = { brand: "Honda", model: "City", year: 2022 };
+      Change the year to 2024. */ -->
+     <!--  <p id = "demo"></p>
+      <script>
+        const car ={ 
+         brand: "Honda",
+         model: "City",
+         year: "2022",
+         display_year:function(){
+            return this.year
+         }
+
+        } 
+        car.year=2024;
+        
+        document.write(car.display_year())
+         
+         
+
+        
+     </script>  -->
+    <!--  <script>
+        let sum ={
+            num1 :20,
+            num2 :40,
+            total : function(){
+                return this.num1 + this.num2
+            } 
+        }
+        sum.num2=80;
+        document.write(sum.total())
+     </script> -->
+    <!--  nested object -->
+      <!-- <script>
+        myobj={
+            name: "rishabh",
+            age: "22",
+            
+                mycar : { 
+                    car1 : "hondacity",
+                    car2 : "maruti800",
+                    car3 : "swift",
+                }
+             }
+        document.write(myobj.mycar.car1)     
+        
+      </script> -->
+      <!--  <script>
+        myobj={
+            name: "rishabh",
+            age: "22",
+            
+                mycar : { 
+                    car1 : "hondacity",
+                    car2 : "maruti800",
+                    car3 : "swift",
+                   display_car :function(){
+                    return this.car 
+                   }
+                }
+             }
+      document.write(myobj.mycar.car1)   
+        
+      </script> -->
+      <script>
+        let student ={
+            name :["rohan","sohan","rahul"],
+            perc:[20,30,80],
+            teacher: ["Prabhat","somil","rishabh"],
+             address:{
+                    mohan: "delta",
+                    sohan: "delhi",
+                    rohan: "faridabad"
+                }
+
+        }
+        document.write(student.name[1]+student.perc[2]+student.teacher[0]+student.address.sohan)
+      </script>
+</body>
+</html>
